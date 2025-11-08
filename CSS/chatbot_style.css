@@ -1,0 +1,63 @@
+body {
+    background-color: skyblue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    flex-direction: column;
+}
+
+.chatbot-container {
+    background-color: rgb(255, 255, 255, 0.15);
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    width: 400px;
+    height: 500px;
+    max-width: 90%;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    padding: 10px;
+}
+
+.chatbot-container {
+    flex: 1;
+    overflow-y: auto;
+    padding: 10px;
+    color: #fff;
+}
+
+.message {
+    margin-bottom: auto;
+    line-height: 1.4;
+}
+
+#chat-form {
+    display: flex;
+    gap: 5px;
+    padding: 8px;
+}
+
+#user-input {
+    flex: 1;
+    padding: 10px;
+    border: none;
+    outline: none;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+#chat-form button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    background-color: #004aad;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#chat-form button:hover {
+    background-color: #00398a;
+}
