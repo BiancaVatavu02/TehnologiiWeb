@@ -1,0 +1,143 @@
+body {
+  display: block;
+  height: auto;
+  background: #eef2f6;
+}
+
+.site-header {
+  background: #2f3e46;
+  color: #fff;
+  padding: 18px 0 14px;
+}
+
+.site-header .container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 18px;
+  text-align: center;
+}
+
+.site-title {
+  margin: 0;
+  font-size: 30px;
+  font-weight: 800;
+}
+
+.site-nav {
+  margin-top: 10px;
+  display: flex;
+  justify-content: center;
+  gap: 26px;
+  flex-wrap: wrap;
+}
+
+.site-nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 14px;
+  opacity: .95;
+}
+
+.site-nav a:hover { text-decoration: underline; }
+
+.site-nav a.active {
+  text-decoration: underline;
+}
+
+.panou-container {
+  max-width: 1100px;
+  margin: 28px auto;
+  padding: 0 18px 40px;
+}
+
+.panou-container > h1 {
+  font-size: 26px;
+  margin: 18px 0 18px;
+  font-weight: 800;
+}
+
+.panou-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.box {
+  background: #fff;
+  border-radius: 10px;
+  padding: 18px;
+  box-shadow: 0 6px 18px rgba(0,0,0,.08);
+  border: 1px solid rgba(0,0,0,.06);
+}
+
+.box h3 {
+  margin: 0 0 12px;
+  font-size: 18px;
+  font-weight: 800;
+}
+
+#ideaForm input,
+#ideaForm textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #d0d7de;
+  border-radius: 6px;
+  margin-bottom: 12px;
+  font-family: inherit;
+  font-size: 14px;
+  background: #fff;
+}
+
+#ideaForm textarea {
+  min-height: 110px;
+  resize: vertical;
+}
+
+#ideaForm button {
+  background: #f1c232;
+  color: #111;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+#ideaForm button:hover {
+  filter: brightness(0.95);
+}
+
+#ideaList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+#ideaList li {
+  padding: 12px 0;
+  border-bottom: 1px solid #e6e6e6;
+}
+
+#ideaList li:last-child {
+  border-bottom: none;
+}
+
+#ideaList strong {
+  display: block;
+  font-size: 16px;
+  margin-bottom: 6px;
+}
+
+#ideaList p {
+  margin: 0 0 8px;
+  color: #333;
+}
+
+#ideaList small {
+  color: #555;
+}
+
+@media (max-width: 900px) {
+  .panou-grid { grid-template-columns: 1fr; }
+}

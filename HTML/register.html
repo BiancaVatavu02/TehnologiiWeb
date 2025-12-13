@@ -12,7 +12,7 @@
             <section class="card">
                 <h1>Inregistreaza-te</h1>
 
-                <form class="register-form" action="#" method="post"
+                <form class="register-form" action="#" method="get"
                 enctype="multipart/form-data">
 
                 <div class="row">
@@ -48,7 +48,7 @@
             <div class="row">
                 <label for="account_type">Tip cont:</label>
                 <select id="account_type" name="account_type">
-                    <option value=""></option>
+                    <option value="">-- Alege un tip de cont --</option>
                     <option value="student">Student</option>
                     <option value="profesor">Profesor</option>
                     <option value="developer">Developer</option>
@@ -78,6 +78,8 @@
                 <textarea id="bio" name="bio" rows="4" placeholder="Scrie cateva cuvinte despre tine..."></textarea>
             </div>
 
+            <div id="errors"></div>
+
             <div class="action">
                 <button type="submit" class="btn primary">Creeaza cont</button>
                 <button type="reset" class="btn ghost">Reseteaza</button>
@@ -88,6 +90,7 @@
             </p>
             </form>
             </section>
+            <script src="../JS/register.js"></script>
         </main>
     </body>
 </html>
