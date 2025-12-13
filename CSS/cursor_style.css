@@ -1,0 +1,15 @@
+body { cursor: none; }
+
+#cursor {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: red;               
+  box-shadow: 0 0 15px red;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  z-index: 2147483647;      
+}
